@@ -9,123 +9,57 @@
 <meta property="og:description" content="Power BI, SQL and Python projects for education and humanitarian programs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://behaajumaa.github.io/">
-<meta property="og:image" content="https://behaajumaa.github.io/img/hr-workforce.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231b4f9c'/%3E%3Cpath d='M3 13V9h2v4zM7 13V7h2v6z' fill='%23a9cbf2'/%3E%3Cpath d='M11 13V3h2v10z' fill='%23f7b500'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1c33);--ink:light-dark(#13233f,#e9f0fa);--soft:light-dark(#4a5a75,#aebdd4);--blue:#1b4f9c;--sky:#a9cbf2;--gold:#f7b500;--link:light-dark(#1b4f9c,#a9cbf2);--line:light-dark(#d5deea,#2b3f61);--tint:light-dark(#e6f0fb,#162a4b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
-.w{max-width:1180px;margin:auto;padding-inline:24px}
-h1,h2,h3{line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance}
-p{margin:0;max-width:62ch}
-a{color:var(--link);text-underline-offset:4px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-img{display:block;width:100%;height:auto}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<meta property="og:image" content="https://behaajumaa.github.io/brand/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Find the number that matters. Behaa Jumaa, data analyst">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16463B">
+<link rel="icon" href="brand/favicon.ico" sizes="32x32">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/icon-180.png">
+<link rel="preload" href="fonts/ArchivoSemiExpanded-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<style>
-.top{background:var(--blue);color:#fff}
-.top a{color:#fff}
-nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding-block:14px}
-nav a{text-decoration:none;padding:9px 0}nav a:hover{text-decoration:underline}
-nav a:first-child{font-weight:700;margin-inline-end:auto}
-@media(max-width:480px){nav{gap:4px 15px;font-size:16px}}
-.intro{padding-block:clamp(36px,6vw,76px) 34px;display:grid;gap:20px}
-h1{font-size:clamp(38px,6.4vw,76px);font-weight:700;max-width:17ch}
-.intro p{font-size:clamp(17px,1.7vw,20px);max-width:56ch;color:#e3edfa}
-.go{display:flex;flex-wrap:wrap;gap:12px}
-.go a{padding:11px 20px;border:2px solid #fff;font-weight:500;text-decoration:none}
-.go a:first-child{background:var(--gold);border-color:var(--gold);color:#13233f}
-.go a:hover{text-decoration:underline}
-figure{margin:0}
-.bars{display:flex;align-items:flex-end;gap:clamp(2px,.6vw,8px);height:clamp(130px,20vw,230px);margin-top:26px}
-.bars i{flex:1;background:var(--sky);position:relative}
-.bars .hot{background:var(--gold)}
-.bars b{position:absolute;bottom:100%;right:0;white-space:nowrap;font:500 15px/1.3 inherit;font-family:inherit;font-style:normal;padding-bottom:6px;text-align:right}
-.yrs{display:flex;justify-content:space-between;font-size:14px;padding-top:6px}
-.top figcaption{font-size:14px;color:#d3e3f7;padding-block:4px 26px}
-</style>
 <header class="top"><div class="w">
-<nav aria-label="Main"><a href="#top" id="top">Behaa Jumaa</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a class="logo" href="#top" id="top"><img src="brand/logo-glass-for-dark.png" width="420" height="144" alt="Behaa Jumaa"></a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <div class="intro">
 <h1>I turn program data into decisions</h1>
 <p>I'm a MEAL and data analyst. I've spent 8 years at Jusoor, working on education programs for Syrian children and youth. I build indicator frameworks, clean data models and Power BI dashboards.</p>
 <div class="go"><a href="#projects">See the projects</a><a href="https://www.linkedin.com/in/behaa-jumaa/">Message me on LinkedIn</a></div>
 </div>
-<figure>
+<figure class="glass">
 <div class="bars" id="bars" role="img" aria-label="Bar chart of aid workers affected by security incidents each year from 1997 to 2024, peaking at 595 in 2023"></div>
 <div class="yrs" aria-hidden="true"><span>1997</span><span>2024</span></div>
 <figcaption>Aid workers killed, wounded or kidnapped each year. 2024 covers January to mid-October. From my aid worker security project.</figcaption>
 </figure>
 </div></header>
 <main>
-<style>
-#projects{padding-block:clamp(48px,7vw,88px) 0}
-h2{font-size:clamp(30px,3.6vw,44px)}
-.p{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
-.p:nth-of-type(even)>:first-child{order:2}
-.p:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
-.p h3{font-size:clamp(23px,2.4vw,31px);margin-block:6px 14px}
-.p .n{color:var(--soft);font-weight:500}
-.p .t{color:var(--soft);font-size:15px;margin-top:14px}
-.p .l{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px;font-weight:500}
-.p .l a{padding-block:8px}
-.p figure img{border:1px solid var(--line)}
-.p figcaption{font-size:14px;color:var(--soft);padding-top:8px}
-.c{background:var(--tint);padding:clamp(20px,3vw,36px)}
-.c p{font-weight:500;margin-bottom:18px}
-.c dl{margin:0;display:grid;gap:16px}
-.c dt{display:flex;justify-content:space-between;gap:12px}
-.c dd{margin:4px 0 0;height:34px;background:var(--blue)}
-.c div:first-child dd{background:var(--gold)}
-.big{background:var(--blue);color:#fff;padding:clamp(28px,4vw,52px)}
-.big strong{display:block;font-size:clamp(46px,7vw,88px);line-height:1;letter-spacing:-.03em}
-.big span{display:block;margin-top:12px;max-width:34ch}
-@media(max-width:800px){.p,.p:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.p:nth-of-type(even)>:first-child{order:0}}
-</style>
 <section id="projects" class="w">
 <h2>Projects</h2>
-<article class="p">
+<article class="p glass">
 <figure><a href="https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9"><img src="img/aid-worker-security-field-journal.jpg" width="1280" height="720" alt="Newspaper-style dashboard with incident totals, yearly trend, countries, attack types and organisations. Opens the live dashboard"></a><figcaption>Dashboard design, Field Journal version</figcaption></figure>
 <div><p class="n">Aid worker security</p><h3>89% of aid workers affected by attacks were national staff</h3><p>I cleaned 4,153 security incidents in SQL, covering 1997 to 2024. Six crises account for 57% of everyone affected, and 2023 was the worst year on record.</p><p class="t">SQL, Python, Power BI</p><p class="l"><a href="https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9">Open the live dashboard</a><a href="https://github.com/Behaajumaa/humanitarian-aid-worker-security">Code and full report</a></p></div>
 </article>
-<article class="p">
+<article class="p glass">
 <figure><a href="https://app.powerbi.com/view?r=eyJrIjoiYjYyYTExODItMTBiNS00NGYzLWIwYWMtZDYzN2M5NWFhMWY5IiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9"><img src="img/hr-workforce.jpg" width="1400" height="787" loading="lazy" alt="Workforce overview page with headcount, hires, exits and turnover, plus exit reasons. Opens the live dashboard"></a><figcaption>Overview page of the Power BI report</figcaption></figure>
 <div><p class="n">HR workforce analytics</p><h3>61% of Google Search hires left, against 16% of referrals</h3><p>A five-page report on who joins, who leaves and whether pay is fair, for a fictional company of 311 employees. Turnover also varies widely by manager: from 24% to 62% in Production.</p><p class="t">Python, Power BI</p><p class="l"><a href="https://app.powerbi.com/view?r=eyJrIjoiYjYyYTExODItMTBiNS00NGYzLWIwYWMtZDYzN2M5NWFhMWY5IiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9">Open the live dashboard</a><a href="https://github.com/Behaajumaa/hr-workforce-analytics">Code</a></p></div>
 </article>
-<article class="p">
-<div class="c"><p>Customers who left, by contract type</p><dl><div><dt><span>Month-to-month</span><b>45.8%</b></dt><dd style="width:100%"></dd></div><div><dt><span>One year</span><b>10.7%</b></dt><dd style="width:23.4%"></dd></div><div><dt><span>Two years</span><b>2.5%</b></dt><dd style="width:5.5%"></dd></div></dl></div>
+<article class="p glass">
+<div class="c"><p>Customers who left, by contract type</p><dl><div><dt><span>Month-to-month</span><b>45.8%</b></dt><dd class="key" style="width:100%"></dd></div><div><dt><span>One year</span><b>10.7%</b></dt><dd style="width:23.4%"></dd></div><div><dt><span>Two years</span><b>2.5%</b></dt><dd style="width:5.5%"></dd></div></dl></div>
 <div><p class="n">Customer churn</p><h3>Month-to-month contracts make up 89% of churn</h3><p>An analysis of 7,043 telecom customers. It ends with six recommendations and the group to call first: 597 active customers worth $51K a month.</p><p class="t">Python, Figma, Power BI</p><p class="l"><a href="https://github.com/Behaajumaa/customer-churn-analysis">Code and findings</a></p></div>
 </article>
-<article class="p">
+<article class="p glass">
 <figure><img src="img/retail-sales.jpg" width="1400" height="788" loading="lazy" alt="Green retail dashboard with revenue, transactions, monthly trend, categories and basket size"><figcaption>Dashboard design</figcaption></figure>
 <div><p class="n">Retail sales performance</p><h3>Large baskets are 30% of orders but 49% of revenue</h3><p>I repaired 12,575 messy transactions and kept 95% of them. Discounts weren't raising basket value, so the advice is to promote bundles and premium items.</p><p class="t">Python, Figma, Power BI</p><p class="l"><a href="https://github.com/Behaajumaa/retail-sales-performance">Code and findings</a></p></div>
 </article>
-<article class="p">
+<article class="p glass">
 <div class="big"><strong>28 million</strong><span>generated records behind a one-page report</span></div>
 <div><p class="n">Syria population, synthetic data</p><h3>A Power BI report built to handle a very large table</h3><p>Pick a year and see the population as it stood at the end of it. All records are randomly generated for practice. They don't describe real people, and no figure is an official statistic.</p><p class="t">MySQL, Python, Power BI</p><p class="l"><a href="https://github.com/Behaajumaa/syria-population-dashboard">Code and method</a></p></div>
 </article>
 </section>
-<style>
-#about{padding-block:clamp(48px,7vw,88px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
-#about h2+p{margin-top:18px}
-#about dl{margin:0;display:grid}
-#about dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:6px 24px;padding-block:16px;border-top:1px solid var(--line)}
-#about dt{font-weight:700}#about dd{margin:0}
-@media(max-width:800px){#about{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){#about dl div{grid-template-columns:minmax(0,1fr)}}
-#contact{background:var(--gold);color:#13233f;padding-block:clamp(40px,6vw,72px)}
-#contact .w{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
-#contact h2{max-width:18ch}
-#contact .go a{border-color:#13233f;color:#13233f}#contact .go a:first-child{background:#13233f;color:#fff}
-#contact :focus-visible{outline-color:#13233f}
-</style>
-<section id="about" class="w">
+<section id="about" class="w"><div class="glass about">
 <div><h2>About me</h2><p>At Jusoor I started as Vice Principal, became MEAL Assistant, and now work as Data Analysis Junior Coordinator. I build the systems that show whether programs are working.</p></div>
 <dl>
 <div><dt>What I do</dt><dd>M&amp;E system design, indicator tracking, baseline and endline assessments, data cleaning and quality checks, Power BI dashboards, donor reporting</dd></div>
@@ -133,7 +67,7 @@ h2{font-size:clamp(30px,3.6vw,44px)}
 <div><dt>Certificates</dt><dd>Google Data Analytics<br>IBM Data Analysis with Python<br>University of Michigan Python for Everybody</dd></div>
 <div><dt>Languages</dt><dd>Arabic (native), English</dd></div>
 </dl>
-</section>
+</div></section>
 </main>
 <footer id="contact"><div class="w"><h2>Have data that needs to make sense?</h2><div class="go"><a href="https://www.linkedin.com/in/behaa-jumaa/">Message me on LinkedIn</a><a href="https://github.com/Behaajumaa">See my GitHub</a></div></div></footer>
 <script>
